@@ -7,10 +7,11 @@
 
 Rails.application.config.middleware.insert_before 0, Rack::Cors do
   allow do
-    origins "*"  # Change '*' to 'http://localhost:8081' if needed for security
+    origins "*" # Change this in production
+
     resource "*",
       headers: :any,
-      methods: [ :get, :post, :put, :patch, :delete, :options ],
-      expose: [ "Authorization" ]  # If using auth headers
+      methods: [ :get, :post, :patch, :put, :delete, :options ],
+      expose: [ "Authorization" ]
   end
 end

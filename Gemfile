@@ -48,4 +48,9 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 
   gem "rack-cors", require: "rack/cors"
+
+  gem "jwt"
+  gem "rack-cors"
+  gem "dotenv-rails", groups: [ :development, :test ]
+  gem "aws-sdk-s3", require: false
 end

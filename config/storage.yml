@@ -32,3 +32,12 @@ local:
 #   service: Mirror
 #   primary: local
 #   mirrors: [ amazon, google, microsoft ]
+
+# config/storage.yml
+b2:
+  service: S3
+  access_key_id: <%= ENV["B2_KEY_ID"] %>
+  secret_access_key: <%= ENV["B2_APPLICATION_KEY"] %>
+  bucket: doorsapi
+  region: us-east-005
+  endpoint: "https://s3.us-east-005.backblazeb2.com"
